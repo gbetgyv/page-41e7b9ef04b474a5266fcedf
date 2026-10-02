@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-bd11435c97.couobzh.cn/sitemap.xml

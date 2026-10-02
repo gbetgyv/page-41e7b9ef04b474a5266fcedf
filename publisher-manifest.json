@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "4f191e28508159dc7fa14611",
+  "owner": "gbetgyv",
+  "repo": "page-41e7b9ef04b474a5266fcedf",
+  "title": "Windup",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "41e7b9ef04b474a5266fcedf",
+      "a": "Windup",
+      "b": "",
+      "entity": "Windup",
+      "brand": "Windup",
+      "separator": "",
+      "path": "index.html",
+      "hash": "a1f9feacd3962f20c259e3678ab2dd46c7ecdb316bb0690b6ce4f88654304f05",
+      "content": {
+        "keyword1": "Windup",
+        "keyword2": "",
+        "primary_entity": "Windup",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "Windup是专注全球网络加速的机场VPN服务商，提供高速稳定节点、多端客户端下载与灵活订阅套餐，助力用户畅享流媒体、游戏与办公加速。欢迎访问Windup官方网站获取最新下载。",
+          "AI_DESCRIPTION": "Windup是专注全球网络加速的机场VPN服务商，提供高速稳定节点、多端客户端下载与灵活订阅套餐，助力用户畅享流媒体、游戏与办公加速。欢迎访问Windup官方网站获取最新下载。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>html{scroll-behavior:auto}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,sans-serif;background:#FFF8F2;color:#2C2C2C;line-height:1.7;font-size:16px}*{box-sizing:border-box}a{color:#E85D4C;text-decoration:none}header{background:#FFFAF7;padding:12px 16px;border-bottom:2px solid #FFD4CC}header nav{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center}header nav a{color:#C44536;font-weight:600;padding:6px 4px}.hero{padding:72px 16px 56px;text-align:center}.hero h1{font-size:2.6rem;color:#E04A3A;margin:0 0 20px;font-weight:800;letter-spacing:0.12em;line-height:1.2}.hero p{font-size:1.12rem;max-width:520px;margin:0 auto 28px;color:#555}.btn{display:inline-block;background:#E85D4C;color:#fff;padding:12px 26px;border-radius:6px;font-weight:600;margin:6px}main{padding-bottom:24px}section{max-width:800px;margin:0 auto;padding:4px 16px 28px}h2{font-size:1.5rem;color:#C73E32;margin:32px 0 14px;padding-bottom:6px;border-bottom:2px solid #FFD8D0}h3{font-size:1.12rem;color:#A83328;margin:18px 0 8px}.plan-list{display:flex;flex-direction:column;gap:14px}.plan{background:#fff;padding:18px 16px;border-radius:10px;border:1px solid #FFCCC2}.plan.featured{border:2px solid #E85D4C;background:#FFF5F3}.plan h3{margin-top:0;color:#E85D4C;font-size:1.25rem}.price{font-size:1.55rem;font-weight:700;color:#E04A3A}.annual{display:block;font-size:0.9rem;color:#777;margin:4px 0 10px}ul{padding-left:1.2em;margin:8px 0}li{margin:4px 0}details{background:#fff;border:1px solid #FFD4CC;border-radius:8px;margin:0 0 10px;padding:2px 14px}summary{padding:12px 0;font-weight:600;color:#C44536}details p{margin:0 0 14px;color:#444}.steps p{margin:0 0 10px}.ad-box{background:#FFF5F2;border:1px dashed #FFB8A8;padding:16px;text-align:center;border-radius:8px}.friends a{display:inline-block;margin:4px 10px 4px 0}footer{background:#FFF0EB;padding:24px 16px;text-align:center;font-size:0.9rem;color:#666;margin-top:20px}footer nav{margin:12px 0}footer nav a{margin:0 8px;color:#C44536}</style><header><nav><a href=\"#about\">品牌简介</a><a href=\"#plans\">订阅套餐</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">配置流程</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><main><section class=\"hero\" id=\"top\"><h1>Windup</h1><p>Windup 官方机场与 VPN 加速服务。高速节点、清晰订阅、多端客户端，专注稳定网络加速与流媒体解锁。</p><a class=\"btn\" href=\"#plans\">查看套餐</a><a class=\"btn\" href=\"#guide\">开始配置</a></section><section id=\"about\"><h2>Windup 品牌简介</h2><p>Windup 是面向个人用户与小团队的机场 VPN 服务。我们提供可导入主流客户端的订阅链接，线路覆盖亚洲、北美与欧洲常用区域，强调晚高峰可用性与流媒体解锁一致性。</p><p>官方网站仅此入口发布套餐说明、配置流程与客户端指引。节点包含普通优化线路与 IPLC 专线资源，旗舰及以上套餐优先分配高带宽入口。Windup 不捆绑来路不明的安装包，客户端请按本页指引前往各应用官方渠道获取。</p><p>服务定位清晰：用可预期的流量与设备数量，换取可重复的加速体验。无论是跨境会议、资料访问还是游戏与影音，都按同一套订阅在多设备间切换。</p></section><section id=\"plans\"><h2>订阅套餐</h2><p>以下为 Windup 当前公开套餐。流量按自然月重置，同时在线设备数以实际连接会话计。年付可锁定优惠价。</p><div class=\"plan-list\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><span class=\"annual\">按年付仅需 ¥150/年</span><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><h3>旗舰版</h3><p class=\"price\">¥35/月</p><span class=\"annual\">按年付仅需 ¥350/年</span><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><span class=\"annual\">按年付仅需 ¥850/年</span><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div></section><section id=\"scenes\"><h2>使用场景</h2><h3>跨境远程办公</h3><p>视频会议、云文档与企业邮箱走优化线路，降低丢包。团队版可按域名分流，办公流量与个人流量隔离。</p><h3>海外流媒体与资讯</h3><p>旗舰版节点针对常见影音平台做原生解锁，减少区域误判。资讯站点与学术数据库同样可走稳定出口。</p><h3>在线游戏加速</h3><p>IPLC 与游戏向节点用于对延迟敏感的对局。请在客户端中固定游戏进程走代理，避免全局模式占用多余流量。</p><h3>多设备日常加速</h3><p>手机、电脑与平板共用同一订阅。注意套餐设备上限，长时间挂机建议使用规则模式而非全局。</p></section><section id=\"guide\"><h2>配置流程</h2><p>Windup 强调可执行的配置流程：先确定套餐与设备数量，再下载客户端，最后导入订阅并选择节点。按下列步骤可在数分钟内完成首次连接。</p><div class=\"steps\"><h3>第一步：选择并确认套餐</h3><p>对照流量、设备数与是否需要 IPLC 或原生解锁，选择基础版、旗舰版或团队版。支付完成后在账户页复制订阅链接，链接视为密钥，请勿公开传播。</p><h3>第二步：准备官方客户端</h3><p>Windows 与 macOS 可使用 Clash 系图形客户端；Android 使用 Clash Meta 类应用；iOS 使用支持订阅的商店应用。务必从应用官方站点或系统商店获取，避免第三方修改包。</p><h3>第三步：导入订阅地址</h3><p>打开客户端的订阅或配置管理，粘贴 Windup 提供的 HTTPS 订阅 URL，执行更新。成功后将出现按地区与用途分组的节点列表。</p><h3>第四步：规则与节点选择</h3><p>推荐规则模式：国内直连、跨境走代理。先测延迟，再按用途选择：办公选稳定中继，游戏选专线，流媒体选解锁组。避免频繁秒切导致会话中断。</p><h3>第五步：验证与日常维护</h3><p>打开测速页或目标站点确认已加速。之后定期在客户端内更新订阅以同步节点变更。流量将尽或设备超限时，按套餐说明升级或下线闲置会话。</p></div></section><section id=\"download\"><h2>客户端下载与官方指引</h2><p>Windup 官网提供订阅与配置说明，客户端安装包由各开源项目或应用商店分发，以降低篡改风险。下载后仅导入本站订阅即可使用。</p><h3>桌面端</h3><p>Windows / macOS：安装 Clash 兼容客户端后，使用「从 URL 更新」导入。系统代理开启后，请检查浏览器是否跟随系统代理。</p><h3>移动端</h3><p>Android：安装支持 Meta 内核的客户端，开启分应用代理可节省流量。iOS：通过商店应用添加订阅，按需打开 VPN 配置描述文件。</p><h3>安全提示</h3><p>认准 Windup 官方网站公布的订阅域名。任何要求你安装来源不明 APK 或关闭系统安全功能的渠道，均与官方无关。下载入口指引：<a href=\"#download\">桌面客户端说明</a> · <a href=\"#guide\">返回配置流程</a></p></section><section id=\"faq\"><h2>常见问题</h2><details><summary>Windup 是什么？和普通 VPN 有何不同？</summary><p>Windup 是机场型订阅服务：你获得的是可更新的节点列表与流量配额，而不是单一固定 App 账号。可在 Clash、Shadowrocket 等客户端中自由选择线路、分流规则与设备，更适合需要同时兼顾办公、流媒体与游戏的用户。</p></details><details><summary>如何完成客户端下载并第一次连上？</summary><p>先在本页套餐区确认方案，复制订阅链接；再按「客户端下载」一节安装对应系统的官方客户端；最后在配置流程第三步粘贴订阅并更新。连接成功后浏览器访问国际站点即可验证。详细顺序见配置流程五个步骤。</p></details><details><summary>流量、设备和节点怎么理解？</summary><p>流量按套餐月度额度统计上行加下行。设备数指同一时间处于连接状态的终端。基础版使用普通线路池；旗舰版增加原生解锁与 IPLC 游戏向节点；团队版提供更高带宽与定制路由。超额后可能限速或需等待下个周期。</p></details><details><summary>流媒体打不开或显示地区不对怎么办？</summary><p>请改用旗舰或团队套餐中的解锁分组，关闭可能暴露真实地址的 WebRTC，并避免同一账号短时间在多地区来回切换。若仍失败，更新订阅后更换同组其他节点再试。</p></details><details><summary>游戏延迟高或容易掉线如何处理？</summary><p>使用带 IPLC 或游戏优化标记的节点，客户端改为规则模式并只代理游戏进程。检查本地 Wi-Fi 干扰与系统省电策略。持续异常可走旗舰版优先工单，说明游戏名称、节点名与大致时段。</p></details><details><summary>年付如何计算？能否更换套餐？</summary><p>年付价格已在各套餐中标明，相当于按月价节省约两个月费用。周期内如需更多流量或设备，可补差升级到更高档。具体结算以账户页订单为准，建议在流量耗尽前完成变更以免中断。</p></details></section><section id=\"ads\"><h2>广告合作</h2><div class=\"ad-box\"><p>Windup 官方网站提供品牌展示与工具类合作位置，内容需与网络加速、客户端教程或合规 ent 工具相关。</p><p><a href=\"#ads\">了解广告位</a> · <a href=\"#links\">查看友链说明</a></p></div></section><section id=\"links\"><h2>友情链接</h2><p class=\"friends\"><a href=\"#\">客户端使用手册</a><a href=\"#\">分流规则说明</a><a href=\"#\">隐私与日志政策摘要</a><a href=\"#\">节点状态公告</a><a href=\"#\">团队版对接指引</a></p><p>友链均为锚点示例入口，实际互换请通过官方合作渠道提交站点信息。</p></section><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer><p>© Windup 官方网站 · 机场订阅与 VPN 网络加速服务</p><nav>网站地图 <a href=\"#about\">简介</a><a href=\"#plans\">套餐</a><a href=\"#scenes\">场景</a><a href=\"#guide\">配置流程</a><a href=\"#download\">下载</a><a href=\"#faq\">问答</a><a href=\"#ads\">广告</a><a href=\"#links\">友链</a></nav><p>请通过本页获取 Windup 订阅说明与客户端下载指引，谨防仿冒站点。</p></footer>",
+          "hash": "d80d304d02b00e11906e9424ecf2ac4bbcef671793ccf523105fa91ed665fa1d",
+          "seo": {
+            "title": "Windup官网 | Windup机场VPN加速器与客户端官方下载",
+            "keywords": "Windup,Windup机场,Windup VPN,Windup加速器,梯子网络加速,加速器客户端下载,官网下载,机场订阅,Clash订阅,网络加速",
+            "description": "Windup是专注全球网络加速的机场VPN服务商，提供高速稳定节点、多端客户端下载与灵活订阅套餐，助力用户畅享流媒体、游戏与办公加速。欢迎访问Windup官方网站获取最新下载。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "couobzh.cn",
+    "host": "p-bd11435c97.couobzh.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "couobzh.cn",
+      "url": "https://couobzh.cn/",
+      "label": "歪兔(YToo)",
+      "apex": "couobzh.cn",
+      "kind": null,
+      "identity": "jxedmwqn/page-fc32ee0755d14e215682ee36"
+    },
+    {
+      "host": "kdeyuxc.cn",
+      "url": "https://kdeyuxc.cn/",
+      "label": "Windup",
+      "apex": "kdeyuxc.cn",
+      "kind": null,
+      "identity": "kcmgexnmk/page-8323ad63e531818df1f2b01e"
+    },
+    {
+      "host": "lhpklrd.cn",
+      "url": "https://lhpklrd.cn/",
+      "label": "Windup",
+      "apex": "lhpklrd.cn",
+      "kind": null,
+      "identity": "jjjpkymfbak/page-45a69d1de053eda3618b744e"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "02f21f06d41709fda3e60560dcbdb130b28137544c7fca9f88afa13bb295443b",
+    "sitemap.xml": "50a53a5626766e7d33abb5bbfa417eca068119f640be53ce218af9d6da168fdd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "644ae0d83801f475c9d2b62c52d3d50d09715785bb97179cfd1a8dafd23062c5",
+    "robots.txt": "0e0b96ffc553e6551a82a2d170d25f36fe0854b5f9d1b3cdd4a61dcecdeffd14",
+    "e8486d83df0ef1a4ddaa37a8ca377281.txt": "459607ba631d08d9776075079b87158ea4c3be4cd720fdebd0b0d852e68c6f10"
+  },
+  "revision": "210b778d99db0dbb891ef79d9c65ec95fdf57d2a22260b72efdd967f443c0aa9"
+}
